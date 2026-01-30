@@ -52,7 +52,9 @@ style.innerHTML = `
     z-index: 1;
     pointer-events: none;
   }
-
+#race .controls {
+  display:none;
+}
   #race { width: 100%; height: 90%; max-width: 56.25vh; position: relative; z-index: 2; }
   
   /* FULLSCREEN BUTTON STYLE */
@@ -62,7 +64,7 @@ style.innerHTML = `
     right: 20px;
     z-index: 1000;
     padding: 10px 15px;
-    background: rgba(0, 122, 255, 0.8);
+    background: #fdfdfa;
     color: white;
     border: none;
     border-radius: 8px;
@@ -136,7 +138,7 @@ document.body.innerHTML = `
   </div>
 
   <div id="race-container">
-    <button id="fullscreen-ctrl">⛶ Fullscreen</button>
+    <button id="fullscreen-ctrl">⛶</button>
     <img src="https://i.ibb.co/p7dFGDP/RgRank-Logo.png" id="logo-bg" class="bg-watermark">
     <div id="race"></div>
   </div>
